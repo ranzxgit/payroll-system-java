@@ -4,7 +4,7 @@ COPROG1 Final Project: Payroll Computation Using Functions
 
 A Java program that computes the monthly salary of an employee (4 weeks per month) and prints a payroll receipt.
 
-## Team S12-10
+## Team S12-10 - DLSL
 - Steven 
 - Ranz 
 - Carlos
@@ -47,6 +47,6 @@ Position `Cashier`, rate `100`, hours `40, 40, 40, 40`, 1 dependent:
 
 | Item | Amount |
 |---|---|
-| Gross pay | ₱16,000.00 |
+| Gross pay | ₱16,000.00 | 
 | Total deductions | ₱4,910.00 |
 | **Net pay** | **₱11,090.00** |
